@@ -122,8 +122,11 @@ hide_anchor: true
     giscusScript.setAttribute('data-repo-id', 'R_kgDOKsdh1g');
     giscusScript.setAttribute('data-category', 'General');
     giscusScript.setAttribute('data-category-id', 'DIC_kwDOKsdh1s4CbYu7');
-    giscusScript.setAttribute('data-mapping', 'pathname');
-    giscusScript.setAttribute('data-strict', '0');
+        giscusScript.setAttribute('data-mapping', 'specific');
+
+giscusScript.setAttribute('data-term', 'index');      // 统一留言区
+
+giscusScript.setAttribute('data-strict', '1');
     giscusScript.setAttribute('data-reactions-enabled', '1');
     giscusScript.setAttribute('data-emit-metadata', '1');
     giscusScript.setAttribute('data-input-position', 'top');
