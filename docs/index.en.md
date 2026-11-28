@@ -125,6 +125,7 @@ Regular releases of new features and improvements.
     giscusScript.setAttribute('data-mapping', 'specific');
 
 giscusScript.setAttribute('data-term', 'index');      // 统一留言区
+
 giscusScript.setAttribute('data-strict', '1');
     giscusScript.setAttribute('data-reactions-enabled', '1');
     giscusScript.setAttribute('data-emit-metadata', '1');
