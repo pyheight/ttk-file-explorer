@@ -130,7 +130,7 @@ giscusScript.setAttribute('data-strict', '1');
     giscusScript.setAttribute('data-reactions-enabled', '1');
     giscusScript.setAttribute('data-emit-metadata', '1');
     giscusScript.setAttribute('data-input-position', 'top');
-    giscusScript.setAttribute('data-lang', 'zh-CN');
+    giscusScript.setAttribute('data-lang', 'en');
     giscusScript.setAttribute('data-loading', 'lazy');
     giscusScript.crossOrigin = 'anonymous';
     giscusScript.async = true;
